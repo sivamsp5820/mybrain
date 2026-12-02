@@ -5,7 +5,7 @@ description: "Apply when writing, running, or auditing unit/integration tests, P
 
 # Testing, Visual QA & ARTEMIS Mobile Verification Rules
 
-Distilled from `pw`, `webapp-testing`, `design-qa`, `ui-visual-validator`, `frontend-design-direction`, `api-test-suite-builder`, `tdd-guide`, `verification-loop`, and the globally configured **ARTEMIS** mobile testing MCP.
+Distilled from `pw`, `e2e-testing`, `webapp-testing`, `ui-qa`, `design-qa`, `ui-visual-validator`, `frontend-design-direction`, `react-testing`, `kotlin-testing`, `api-test-suite-builder`, `tdd-guide`, `verification-loop`, `verifier`, and the globally configured **ARTEMIS** mobile testing MCP.
 
 ## 1. Web App Testing (`pw`, `webapp-testing`, `senior-qa`)
 - **Playwright Golden Rules**:

@@ -5,7 +5,7 @@ description: "Apply when designing, building, styling, auditing, or reviewing My
 
 # Web App Standards (TypeScript, React / Next.js & Gemini Frontend Design)
 
-Distilled from `gemini-frontend-design`, `frontend-design-direction`, `frontend-a11y`, `frontend-patterns`, `nextjs-developer`, `nextjs-app-router-patterns`, `react-expert`, `typescript-pro`, `tailwind-design-system`, `frontend-security-coder`, and `a11y-audit`.
+Distilled from `gemini-frontend-design`, `frontend-design-direction`, `frontend-a11y`, `frontend-patterns`, `react-patterns`, `react-performance`, `typescript-patterns`, `accessibility`, `nextjs-developer`, `nextjs-app-router-patterns`, `react-expert`, `typescript-pro`, `tailwind-design-system`, `frontend-security-coder`, and `a11y-audit`.
 
 ## 1. TypeScript Discipline
 - Enable `"strict": true`, `"noUncheckedIndexedAccess": true`, and `"isolatedModules": true`.

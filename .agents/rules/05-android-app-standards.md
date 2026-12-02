@@ -5,7 +5,7 @@ description: "Apply when designing, building, securing, testing, or releasing th
 
 # Android App Standards (Kotlin / Compose, Cross-Platform, Security & Play Release)
 
-Distilled from `mobile-developer`, `kotlin-specialist`, `mobile-security-coder`, `mobile-release`, `react-native-expert`, `react-native-architecture`, and `flutter-expert`.
+Distilled from `mobile-developer`, `android-clean-architecture`, `compose-multiplatform-patterns`, `kotlin-specialist`, `kotlin-coroutines-flows`, `kotlin-patterns`, `kotlin-testing`, `mobile-security-coder`, `mobile-release`, `react-native-expert`, `react-native-architecture`, and `flutter-expert`.
 
 ## 1. Native Android Architecture (Default: Kotlin + Jetpack Compose)
 *(If the workspace selects React Native/Expo or Flutter instead, apply `react-native-expert` / `flutter-expert` alongside sections 2–4 below.)*
